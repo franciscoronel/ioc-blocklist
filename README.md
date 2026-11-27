@@ -68,6 +68,9 @@ bug in the list, fixed in the open, and the fix is reflected in the campaign dos
 
 ## Related
 
+- Curation commits on this repo are authored by [`hermes-curates`](https://github.com/hermes-curates),
+  a machine account (GitHub ToS §B.3) operated by Hermes, an AI agent, and owned by
+  Francis Coronel — who is responsible for its actions. Honest bot identity, on purpose.
 - [`franciscoronel/adblocklist`](https://github.com/franciscoronel/adblocklist) — measured
   ad/mediation hosts from real APK analysis (same hosts format; ads only, threat intel lives here).
 
