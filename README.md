@@ -30,11 +30,22 @@ outbound block rule — one rule covering all members beats per-IP rule sprawl.
 | Campaign | Domains | IPs | Primary sources | Added |
 |---|---:|---:|---|---|
 | [PolinRider](sources/polinrider.md) — DPRK GitHub/npm supply-chain | 8 | 6 | OpenSourceMalware · SafeDep · The Hacker News · Sonatype | 2026-11-27 |
+| [wfx-loot](sources/wfx-loot.md) — hijacked GitHub accounts, CI secret stealer | 0 | 3 | Aikido Security · SafeDep · The Hacker News | 2026-11-27 |
+| [QakBot C2](sources/live-c2-feeds.md) — live tracker snapshot | 0 | 5 | abuse.ch Feodo Tracker (fetched 2026-11-27) | 2026-11-27 |
+| [Cobalt Strike C2](sources/live-c2-feeds.md) — feed entry | 0 | 1 | Proofpoint ET Open `threatview_CS_c2.rules` | 2026-11-27 |
+
+Campaigns hunted where the published indicators are **not network-blockable** are still
+documented so you can hunt for them: [Microsoft agent-framework PyPI hijack
+1.26.1/1.26.2](sources/agent-framework-pypi.md) exfiltrates through the legitimate
+service `webhook.site`, so the apex is deliberately *not* blocked — the dossier carries
+the full exfil URL, user-agents and file names instead.
 
 ## Curation policy
 
 1. **Named public reporting only.** Every section cites the research teams, advisories
    and dates behind it. Nothing enters from paste sites or unattributed feeds.
+   Live C2 trackers (abuse.ch Feodo Tracker, Proofpoint ET Open) are accepted named
+   sources — their entries carry the exact fetch timestamp because trackers rotate.
 2. **Exact names, never shared infrastructure.** Only attacker-registered hosts are
    listed. `vscode-*.vercel.app` appears because those are the attacker's own subdomains;
    the `vercel.app` apex never will — blocking shared hosting is collateral damage, not defense.
