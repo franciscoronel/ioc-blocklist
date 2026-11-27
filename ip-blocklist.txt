@@ -1,0 +1,15 @@
+# IP-only IOCs — bare IPv4, one per line, for router/firewall blocklists
+# (pfSense/OPNsense aliases, iptables/nft sets, Cisco/pf tables).
+# NOT hosts format on purpose: an IP with no domain cannot live in a DNS blocklist.
+# Every address is attributed in sources/<campaign>.md with its observed window.
+# Recycled infrastructure warning: these were live in the stated windows; re-verify
+# before blanket-blocking a stale entry.
+
+# POLINRIDER C2 servers  (SafeDep report 2026-11-24; The Hacker News 2026-11-26)
+# observed 2026-11-04 .. 2026-11-27
+95.135.181.84
+95.135.181.151
+103.179.143.219
+23.27.13.72
+166.88.134.75
+103.179.142.155

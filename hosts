@@ -1,0 +1,16 @@
+# -------------------------------------
+# POLINRIDER C2  (8)  — sources/polinrider.md
+# -------------------------------------
+# Attacker bootstrap servers for the .vscode/tasks.json curl|bash vector
+# (URL shape: https://<sub>.vercel.app/settings/(mac|linux|win)?flag=<N>).
+# Exact attacker-registered subdomains only — the vercel.app apex is shared
+# hosting and is deliberately NOT blocked.
+0.0.0.0 260120.vercel.app
+0.0.0.0 default-configuration.vercel.app
+0.0.0.0 vscode-settings-bootstrap.vercel.app
+0.0.0.0 vscode-settings-config.vercel.app
+0.0.0.0 vscode-bootstrapper.vercel.app
+0.0.0.0 vscode-load-config.vercel.app
+# Fake-recruitment domains used by the same campaign (AccuraSoftHire / HuntRole lures)
+0.0.0.0 accurasofthire.com
+0.0.0.0 huntrole.org
