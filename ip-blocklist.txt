@@ -78,3 +78,6 @@
 
 # threat indicator blocked 2026-12-15
 2a03:b0c0:3:f0:0:3:6ea3:c000
+
+# threat indicator blocked 2026-12-16
+34.185.73.55
