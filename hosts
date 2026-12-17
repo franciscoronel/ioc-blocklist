@@ -14,3 +14,29 @@
 # Fake-recruitment domains used by the same campaign (AccuraSoftHire / HuntRole lures)
 0.0.0.0 accurasofthire.com
 0.0.0.0 huntrole.org
+# -------------------------------------
+# KEENADU C2  (17)  — sources/keenadu.md
+# -------------------------------------
+# Android firmware backdoor (Zygote implant, supply-chain) C2 domains.
+# Kaspersky 2026-02-17 + Sophos + Threadlinqs TL-2026-8548 (2026-12-05).
+# iboot.site and search-hub.cn still resolve; the rest are taken down /
+# sinkholed (no A record) — listed for re-registration guard. search-hub.cn
+# is a dedicated attacker domain (Cloudflare-fronted); apex block covers its
+# subdomains (C2 host trends.search-hub.cn). Re-verify before trusting as live.
+0.0.0.0 iboot.site
+0.0.0.0 search-hub.cn
+0.0.0.0 keepgo123.com
+0.0.0.0 gsonx.com
+0.0.0.0 fbsimg.com
+0.0.0.0 tmgstatic.com
+0.0.0.0 gbugreport.com
+0.0.0.0 aifacecloud.com
+0.0.0.0 playstations.click
+0.0.0.0 uscelluliar.com
+0.0.0.0 gstatic2.com
+0.0.0.0 glogstatic.com
+0.0.0.0 ytimg2.com
+0.0.0.0 gmsstatic.com
+0.0.0.0 sliidee.com
+0.0.0.0 newsroomlabss.com
+0.0.0.0 fbgraph.com

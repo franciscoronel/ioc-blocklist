@@ -84,3 +84,15 @@
 
 # threat indicator blocked 2026-12-16
 34.80.52.53
+
+# KEENADU C2 servers  (Kaspersky 2026-02-17; Sophos; Threadlinqs TL-2026-8548
+# 2026-12-05). iboot.site still resolves to 103.72.144.162; the four Kaspersky
+# IPs are the published C2. No LAN contact observed 2026-12-17 (fwlog + Pi-hole
+# hunt clean); NO-FEED-CLAIM on ET Open/feodo. search-hub.cn's Cloudflare IPs
+# (172.67.151.110 / 104.21.88.170) are shared infra — deliberately NOT listed.
+# Re-verify before blocking (domains mostly dead; see sources/keenadu.md).
+67.198.232.4
+67.198.232.187
+110.34.191.81
+110.34.191.82
+103.72.144.162
