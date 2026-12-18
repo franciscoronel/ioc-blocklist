@@ -99,3 +99,6 @@
 
 # threat indicator blocked 2026-12-18
 85.11.167.246
+
+# threat indicator blocked 2026-12-18
+85.11.167.33
