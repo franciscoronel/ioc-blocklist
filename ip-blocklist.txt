@@ -273,3 +273,6 @@
 
 # threat indicator blocked 2026-12-21
 2600:1900:0:3a02::700
+
+# threat indicator blocked 2026-12-21
+2600:1900:0:3505::200
