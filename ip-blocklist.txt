@@ -471,3 +471,6 @@
 
 # threat indicator blocked 2026-12-26
 91.92.40.124
+
+# threat indicator blocked 2026-12-26
+91.92.40.126
