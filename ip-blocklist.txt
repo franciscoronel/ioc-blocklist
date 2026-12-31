@@ -678,3 +678,6 @@
 
 # threat indicator blocked 2026-12-31
 34.104.131.143
+
+# threat indicator blocked 2026-12-31
+34.65.179.137
