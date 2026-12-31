@@ -669,3 +669,6 @@
 
 # threat indicator blocked 2026-12-31
 34.165.13.18
+
+# threat indicator blocked 2026-12-31
+8.230.109.137
