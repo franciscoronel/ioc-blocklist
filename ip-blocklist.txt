@@ -696,3 +696,6 @@
 
 # threat indicator blocked 2027-01-01
 34.154.61.8
+
+# threat indicator blocked 2027-01-01
+35.228.101.204
