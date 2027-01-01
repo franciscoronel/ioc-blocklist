@@ -687,3 +687,6 @@
 
 # threat indicator blocked 2027-01-01
 81.171.72.135
+
+# threat indicator blocked 2027-01-01
+81.171.74.60
